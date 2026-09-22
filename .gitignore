@@ -1,5 +1,25 @@
+# Visual Studio
 .vs/
+*.user
+*.suo
+
+# Build output
 bin/
 bin-int/
 
-*.user
+# Visual Studio generated project files
+*.vcxproj.user
+
+# Debugging / profiling
+*.pdb
+*.ilk
+*.log
+
+# CMake (if ever used)
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# OS
+.DS_Store
+Thumbs.db

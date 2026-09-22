@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-  </Configurations> 
-  <Project Path="Sandbox/Sandbox.vcxproj" Id="fe273b63-075c-4a12-9ab0-f153eb197550" />
-  <Project Path="Juniper/Juniper.vcxproj" Id="d074a93f-f9bc-48e9-918b-c642105e2b7d" />
-</Solution>

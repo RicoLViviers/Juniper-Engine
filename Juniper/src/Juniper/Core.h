@@ -1,7 +1,7 @@
 #pragma once
 
 #ifdef JP_PLATFORM_WINDOWS
-	#ifdef JP_BIULD_DLL
+	#ifdef JP_BUILD_DLL
 		#define JUNIPER_API __declspec(dllexport)
 	#else
 		#define JUNIPER_API __declspec(dllimport)
